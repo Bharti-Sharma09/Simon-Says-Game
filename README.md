@@ -1,5 +1,3 @@
-# Simon-Says-Game
-A responsive Simon Says memory game built with HTML, CSS, and Vanilla JavaScript, featuring progressive levels, sequence validation, score tracking, animations, and game restart functionality.
 # 🎮 Simon Says Game
 
 An interactive **Simon Says memory game** built using **HTML, CSS, and Vanilla JavaScript**. The game generates a progressively increasing color sequence, and the player must remember and reproduce the sequence correctly.
